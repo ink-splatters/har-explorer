@@ -4,8 +4,6 @@ export const CREATOR_GITHUB_URL = "https://github.com/ShariarShuvo1";
 export const REPOSITORY_URL = "https://github.com/ShariarShuvo1/har-explorer";
 export const SITE_NAME = "HAR Explorer";
 
-export const GA_MEASUREMENT_ID = "G-RY149KJ0QL";
-
 const DEFAULT_SITE_URL = "https://har-explorer.vercel.app";
 
 /**
